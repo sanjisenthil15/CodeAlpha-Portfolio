@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Sanjith S - Computer Science Engineering Student and Full Stack Developer. Developing real-world software solutions through web development, AI, and IoT.">
+    <meta name="keywords" content="Sanjith S, Portfolio, Computer Science Engineering, Full Stack Developer, AI, IoT, Web Development, EvalUI, MeetSure">
+    <meta name="author" content="Sanjith S">
+    <title>Sanjith S | Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor Follower -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Background Canvas for Particles -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Background Glow Blobs -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Sanjith S<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="resume.pdf" download="Sanjith_S_Resume.pdf" class="btn btn-sm btn-nav magnetic">
+                    <span>Download Resume</span>
+                    <i data-lucide="download"></i>
+                </a>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container scroll-reveal">
+                        <span class="badge"><span class="badge-dot"></span> Open to Internships</span>
+                    </div>
+                    
+                    <h1 class="hero-title scroll-reveal">
+                        Hi, I'm <span class="gradient-text">Sanjith S</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle scroll-reveal">
+                        <span id="typed-text"></span><span class="cursor-pipe">|</span>
+                    </h2>
+                    
+                    <p class="hero-description scroll-reveal">
+                        Building real-world software solutions through web development, AI, and IoT technologies.
+                    </p>
+                    
+                    <div class="hero-buttons scroll-reveal">
+                        <a href="#projects" class="btn btn-primary magnetic">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                        <a href="resume.pdf" download="Sanjith_S_Resume.pdf" class="btn btn-secondary magnetic">
+                            <span>Download Resume</span>
+                            <i data-lucide="download"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Hero Social Icons -->
+                    <div class="hero-socials scroll-reveal">
+                        <a href="mailto:sanjisenthil06@gmail.com" class="hero-social-link magnetic" title="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-email"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sanjith-senthil-461550331" target="_blank" rel="noopener noreferrer" class="hero-social-link magnetic" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://github.com/sanjisenthil15" target="_blank" rel="noopener noreferrer" class="hero-social-link magnetic" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recruiter-friendly Developer Terminal Mockup -->
+                <div class="hero-visual scroll-reveal">
+                    <div class="glass-card terminal-card magnetic">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">developer.js</span>
+                        </div>
+                        <div class="terminal-body">
+                            <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Sanjith S"</span>,
+  role: <span class="code-string">"CSE Student & Developer"</span>,
+  interests: [
+    <span class="code-string">"Full Stack Development"</span>,
+    <span class="code-string">"AI & Machine Learning"</span>,
+    <span class="code-string">"Internet of Things"</span>
+  ],
+  academicFocus: <span class="code-string">"Computer Science Engineering"</span>,
+  currentStatus: <span class="code-string">"Seeking Internships"</span>
+};
+
+<span class="code-keyword">console</span>.log(<span class="code-keyword">new</span> <span class="code-class">Solution</span>(developer).build());</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+                <span>Scroll Down</span>
+                <i data-lucide="chevron-down" class="bounce"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info scroll-reveal">
+                        <h3 class="about-subtitle">Fusing Engineering with Actionable Code</h3>
+                        <p class="about-text">
+                            Passionate Computer Science Engineering student with hands-on experience in Full Stack Development, Artificial Intelligence, UI/UX Design, and IoT systems. Interested in solving real-world problems through innovative technology and continuously learning modern tools and frameworks.
+                        </p>
+                        
+                        <div class="education-card glass-card">
+                            <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+                            <div class="edu-details">
+                                <h4>B.E. Computer Science Engineering</h4>
+                                <p class="edu-institute">Undergraduate Engineering Program</p>
+                                <p class="edu-status">Current CSE Student</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details scroll-reveal">
+                        <div class="glass-card details-card">
+                            <h4 class="card-title-small">Core Focus Areas</h4>
+                            <ul class="details-list">
+                                <li>
+                                    <div class="details-icon"><i data-lucide="layout-template"></i></div>
+                                    <div class="details-desc">
+                                        <h5>Full Stack Web</h5>
+                                        <p>Designing modern, responsive interfaces and backend systems.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="details-icon"><i data-lucide="brain-circuit"></i></div>
+                                    <div class="details-desc">
+                                        <h5>AI Integrations</h5>
+                                        <p>Leveraging Large Language Models and APIs for intelligent applications.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="details-icon"><i data-lucide="cpu"></i></div>
+                                    <div class="details-desc">
+                                        <h5>IoT Systems</h5>
+                                        <p>Connecting hardware sensors and telemetry to data dashboards.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    
+                    <!-- Programming -->
+                    <div class="glass-card skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="terminal" class="category-icon"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-items-grid">
+                            <div class="skill-tag-card">C</div>
+                            <div class="skill-tag-card">Python</div>
+                            <div class="skill-tag-card">Java</div>
+                            <div class="skill-tag-card">JavaScript</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Frontend -->
+                    <div class="glass-card skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="layout" class="category-icon"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skill-items-grid">
+                            <div class="skill-tag-card">HTML</div>
+                            <div class="skill-tag-card">CSS</div>
+                            <div class="skill-tag-card">React</div>
+                            <div class="skill-tag-card">Tailwind CSS</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Backend -->
+                    <div class="glass-card skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="server" class="category-icon"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skill-items-grid">
+                            <div class="skill-tag-card">Node.js</div>
+                            <div class="skill-tag-card">Express.js</div>
+                            <div class="skill-tag-card">FastAPI</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Databases -->
+                    <div class="glass-card skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="database" class="category-icon"></i>
+                            <h3>Database</h3>
+                        </div>
+                        <div class="skill-items-grid">
+                            <div class="skill-tag-card">MongoDB</div>
+                            <div class="skill-tag-card">MySQL</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools -->
+                    <div class="glass-card skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="wrench" class="category-icon"></i>
+                            <h3>Tools</h3>
+                        </div>
+                        <div class="skill-items-grid">
+                            <div class="skill-tag-card">GitHub</div>
+                            <div class="skill-tag-card">Figma</div>
+                            <div class="skill-tag-card">Canva</div>
+                            <div class="skill-tag-card">Prompt Engineering</div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-list">
+                    
+                    <!-- Project 1: EvalUI -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-visual">
+                            <div class="project-ui-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-url">evalui.dev/workspace</span>
+                                </div>
+                                <div class="mockup-body evalui-mock">
+                                    <div class="mock-sidebar"></div>
+                                    <div class="mock-content">
+                                        <div class="mock-bar chart-bar-1"></div>
+                                        <div class="mock-bar chart-bar-2"></div>
+                                        <div class="mock-comparison">
+                                            <div class="diff-left">DOM Tree</div>
+                                            <div class="diff-slider"></div>
+                                            <div class="diff-right">Pixel Match</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glow-shadow shadow-indigo"></div>
+                        </div>
+                        
+                        <div class="project-info">
+                            <span class="project-status-badge completed">Completed</span>
+                            <h3 class="project-name">EvalUI</h3>
+                            <p class="project-description">
+                                Built an explainable frontend code evaluation platform that automatically checks HTML, CSS and JavaScript assignments using DOM validation and intelligent visual comparison.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Puppeteer</span>
+                                <span class="tag">Pixelmatch</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/sanjisenthil15/evalui" target="_blank" rel="noopener noreferrer" class="project-link magnetic">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: MeetSure -->
+                    <article class="project-card reverse scroll-reveal">
+                        <div class="project-visual">
+                            <div class="project-ui-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-url">meetsure.ai/dashboard</span>
+                                </div>
+                                <div class="mockup-body meetsure-mock">
+                                    <div class="meeting-wave">
+                                        <span class="wave-bar bar-1"></span>
+                                        <span class="wave-bar bar-2"></span>
+                                        <span class="wave-bar bar-3"></span>
+                                        <span class="wave-bar bar-4"></span>
+                                        <span class="wave-bar bar-5"></span>
+                                    </div>
+                                    <div class="meeting-summary">
+                                        <div class="summary-line"></div>
+                                        <div class="summary-line short"></div>
+                                        <div class="insights-bullets">
+                                            <div class="bullet"><i data-lucide="check" class="bullet-check"></i> Whisper Audio</div>
+                                            <div class="bullet"><i data-lucide="check" class="bullet-check"></i> AI Text Summary</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glow-shadow shadow-purple"></div>
+                        </div>
+                        
+                        <div class="project-info">
+                            <span class="project-status-badge completed">Completed</span>
+                            <h3 class="project-name">MeetSure</h3>
+                            <p class="project-description">
+                                Developed an AI-powered application that converts meeting recordings into transcripts, summaries, and key discussion points.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">Whisper</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/sanjisenthil15/meetsure" target="_blank" rel="noopener noreferrer" class="project-link magnetic">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Diabetics Detection & Live Tracking -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-visual">
+                            <div class="project-ui-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-url">diabeticstrack.iot</span>
+                                </div>
+                                <div class="mockup-body iot-mock">
+                                    <div class="iot-graph">
+                                        <svg viewBox="0 0 200 80" class="svg-graph">
+                                            <path d="M 0,55 Q 30,20 60,45 T 120,25 T 180,50 T 200,35" fill="none" stroke="var(--accent-glow)" stroke-width="2"/>
+                                            <circle cx="60" cy="45" r="4" fill="var(--accent-primary)"/>
+                                            <circle cx="120" cy="25" r="4" fill="var(--accent-primary)"/>
+                                        </svg>
+                                    </div>
+                                    <div class="iot-telemetry">
+                                        <div class="telemetry-box">
+                                            <span class="label">Firebase DB</span>
+                                            <span class="value">Connected</span>
+                                        </div>
+                                        <div class="telemetry-box">
+                                            <span class="label">GPS Status</span>
+                                            <span class="value normal">Active GPS</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glow-shadow shadow-blue"></div>
+                        </div>
+                        
+                        <div class="project-info">
+                            <span class="project-status-badge completed">Completed</span>
+                            <h3 class="project-name">Diabetics Detection and Live Tracking System</h3>
+                            <p class="project-description">
+                                Created an IoT-based health monitoring system with live tracking and emergency alert capabilities.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">ESP32</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">GPS</span>
+                                <span class="tag">GSM</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/sanjisenthil15/diabetics-iot" target="_blank" rel="noopener noreferrer" class="project-link magnetic">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Studio Y7 -->
+                    <article class="project-card reverse scroll-reveal">
+                        <div class="project-visual">
+                            <div class="project-ui-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-url">studioy7.photography</span>
+                                </div>
+                                <div class="mockup-body photography-mock">
+                                    <div class="photo-grid">
+                                        <div class="photo-img item-1"></div>
+                                        <div class="photo-img item-2"></div>
+                                        <div class="photo-img item-3"></div>
+                                    </div>
+                                    <div class="photo-desc">
+                                        <div class="p-line"></div>
+                                        <div class="p-line width-70"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glow-shadow shadow-purple"></div>
+                        </div>
+                        
+                        <div class="project-info">
+                            <span class="project-status-badge completed">Completed</span>
+                            <h3 class="project-name">Studio Y7</h3>
+                            <p class="project-description">
+                                Designed and developed a modern photography portfolio website with elegant UI and responsive layouts.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">Framer Motion</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/sanjisenthil15/studio-y7" target="_blank" rel="noopener noreferrer" class="project-link magnetic">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Personal Portfolio -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-visual">
+                            <div class="project-ui-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-url">sanjith-s.dev</span>
+                                </div>
+                                <div class="mockup-body portfolio-mock">
+                                    <div class="p-header"></div>
+                                    <div class="p-hero">
+                                        <div class="p-circle"></div>
+                                        <div class="p-title-line"></div>
+                                        <div class="p-para-line"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glow-shadow shadow-indigo"></div>
+                        </div>
+                        
+                        <div class="project-info">
+                            <span class="project-status-badge ongoing">Ongoing</span>
+                            <h3 class="project-name">Personal Portfolio Website</h3>
+                            <p class="project-description">
+                                Designing and developing a personal portfolio website to showcase projects, skills, and achievements.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Figma</span>
+                            </div>
+                            
+                            <div class="project-links">
+                                <a href="https://github.com/sanjisenthil15/portfolio" target="_blank" rel="noopener noreferrer" class="project-link magnetic">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                
+                <div class="achievements-layout">
+                    <!-- Left: Achievements / Hackathons -->
+                    <div class="achievements-half">
+                        <div class="section-header scroll-reveal">
+                            <h2 class="section-title">Hackathons</h2>
+                            <div class="title-underline"></div>
+                        </div>
+                        
+                        <div class="timeline scroll-reveal">
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">24-Hour Event</span>
+                                    <h4>Dev Battle Hackathon</h4>
+                                    <span class="timeline-achievement">Participant</span>
+                                    <p>Collaboratively developed and presented a functional software prototype in a high-intensity 24-hour sprint. Collaborated on frontend integration and real-time state synchronizations.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">24-Hour Event</span>
+                                    <h4>Sarvam'26 Hackathon</h4>
+                                    <span class="timeline-achievement">Participant</span>
+                                    <p>Designed a smart software utility aiming at real-world problem statement challenges, working under constraints with local AI APIs and structured datasets.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">24-Hour Event</span>
+                                    <h4>Tensor'26 Hackathon</h4>
+                                    <span class="timeline-achievement">Participant</span>
+                                    <p>Engineered and pitched an IoT/AI solution, focusing on integrating telemetry data pipelines with live visual analytics dashboards.</p>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Certifications -->
+                    <div class="certifications-half">
+                        <div class="section-header scroll-reveal">
+                            <h2 class="section-title">Certifications</h2>
+                            <div class="title-underline"></div>
+                        </div>
+                        
+                        <div class="certs-grid scroll-reveal">
+                            
+                            <div class="glass-card cert-card magnetic">
+                                <div class="cert-icon-container">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>Data Structures and Algorithms in C</h4>
+                                    <p class="cert-issuer">Udemy</p>
+                                    <span class="cert-status">Verified Credential</span>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-card cert-card magnetic">
+                                <div class="cert-icon-container">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>Introduction to Python Programming</h4>
+                                    <p class="cert-issuer">Sololearn</p>
+                                    <span class="cert-status">Verified Credential</span>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-card cert-card magnetic">
+                                <div class="cert-icon-container">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="cert-details">
+                                    <h4>Prompt Engineering for Everyone</h4>
+                                    <p class="cert-issuer">Cognitive Class</p>
+                                    <span class="cert-status">Verified Credential</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Contact</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    
+                    <!-- Contact Form Card -->
+                    <div class="glass-card contact-form-container scroll-reveal">
+                        <h3>Drop a Message</h3>
+                        <p class="form-sub">Have a question or looking to collaborate? Send a message directly.</p>
+                        
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" " autocomplete="name">
+                                <label for="name">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" " autocomplete="email">
+                                <label for="email">Your Email</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Your Message</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary magnetic w-full">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Channels -->
+                    <div class="contact-channels scroll-reveal">
+                        <div class="glass-card channels-card">
+                            <h3>Connect Directly</h3>
+                            <p class="channels-sub">Feel free to connect with me for internships, collaborations, project discussions, and technology-related opportunities.</p>
+                            
+                            <div class="channels-list">
+                                <a href="mailto:sanjisenthil06@gmail.com" class="channel-item magnetic" title="Email Sanjith">
+                                    <div class="channel-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-email"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                    </div>
+                                    <div class="channel-info">
+                                        <h4>Email</h4>
+                                        <p>sanjisenthil06@gmail.com</p>
+                                    </div>
+                                    <div class="channel-arrow"><i data-lucide="chevron-right"></i></div>
+                                </a>
+                                
+                                <a href="https://www.linkedin.com/in/sanjith-senthil-461550331" target="_blank" rel="noopener noreferrer" class="channel-item magnetic" title="View LinkedIn Profile">
+                                    <div class="channel-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                                    </div>
+                                    <div class="channel-info">
+                                        <h4>LinkedIn</h4>
+                                        <p>linkedin.com/in/sanjith-senthil</p>
+                                    </div>
+                                    <div class="channel-arrow"><i data-lucide="chevron-right"></i></div>
+                                </a>
+                                
+                                <a href="https://github.com/sanjisenthil15" target="_blank" rel="noopener noreferrer" class="channel-item magnetic" title="View GitHub Profile">
+                                    <div class="channel-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    </div>
+                                    <div class="channel-info">
+                                        <h4>GitHub</h4>
+                                        <p>github.com/sanjisenthil15</p>
+                                    </div>
+                                    <div class="channel-arrow"><i data-lucide="chevron-right"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Designed and Developed by Sanjith S</p>
+                <p class="footer-subtitle">Computer Science Engineering Student | Full Stack Developer | AI Enthusiast</p>
+            </div>
+            <div class="footer-center">
+                <!-- Footer Social Icons -->
+                <div class="footer-socials">
+                    <a href="mailto:sanjisenthil06@gmail.com" class="footer-social-link magnetic" title="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-email"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sanjith-senthil-461550331" target="_blank" rel="noopener noreferrer" class="footer-social-link magnetic" title="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="https://github.com/sanjisenthil15" target="_blank" rel="noopener noreferrer" class="footer-social-link magnetic" title="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon svg-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#home" class="btn btn-sm btn-nav-secondary magnetic">Back to Top <i data-lucide="arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification for contact form submission -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i data-lucide="check-circle" class="toast-icon"></i>
+            <div class="toast-message">
+                <h4 id="toast-title">Message Sent!</h4>
+                <p id="toast-body">Thank you, I'll get back to you shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 250 >>
+stream
+BT
+/F1 24 Tf
+72 712 Td
+(Sanjith S - Resume) Tj
+0 -40 Td
+/F1 14 Tf
+(Computer Science Engineering Student) Tj
+0 -25 Td
+(Full Stack Developer | AI Enthusiast) Tj
+0 -40 Td
+/F1 12 Tf
+(Email: sanjisenthil06@gmail.com) Tj
+0 -20 Td
+(GitHub: github.com/sanjisenthil15) Tj
+0 -20 Td
+(LinkedIn: linkedin.com/in/sanjith-senthil-461550331) Tj
+0 -40 Td
+/F1 10 Tf
+(This is a placeholder for Sanjith's official resume.) Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000257 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+558
+%%EOF
